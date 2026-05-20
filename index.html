@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cleaora - Effortless Cleaning, Instant Shine</title>
+    <style>
+        :root {
+            --primary: #0056b3;
+            --secondary: #00bfff;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --card-bg: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f1f5f9;
+            color: #334155;
+        }
+        header {
+            background: linear-gradient(135deg, #e0f2fe, #ffffff);
+            text-align: center;
+            padding: 25px 20px;
+            border-bottom: 4px solid var(--primary);
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+        }
+        .brand-logo {
+            max-width: 250px;
+            height: auto;
+            margin-bottom: 5px;
+        }
+        .tagline {
+            font-size: 1.2rem;
+            color: var(--primary);
+            font-weight: 600;
+            margin-top: 5px;
+            letter-spacing: 1px;
+        }
+        .contact-bar {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .contact-bar a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05), 0 4px 6px -2px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1);
+        }
+        .card-img-container {
+            height: 320px;
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            border-bottom: 1px solid #edf2f7;
+        }
+        .card-img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+        .card-body {
+            padding: 25px;
+            text-align: left;
+        }
+        .product-title {
+            font-size: 1.4rem;
+            color: var(--dark);
+            margin: 0 0 10px 0;
+            font-weight: 700;
+        }
+        .size-tag {
+            display: inline-block;
+            background: #e0f2fe;
+            color: var(--primary);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .features {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+            font-size: 0.95rem;
+            color: #475569;
+        }
+        .features li {
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 20px;
+        }
+        .features li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: bold;
+        }
+        .order-btn {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background: linear-gradient(to right, #10b981, #059669);
+            color: white;
+            padding: 12px 0;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: 0.2s;
+        }
+        .order-btn:hover {
+            background: #047857;
+        }
+        footer {
+            background-color: var(--dark);
+            color: #94a3b8;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.jpg" alt="Cleaora Logo" class="brand-logo" onerror="this.src='https://via.placeholder.com/250x100?text=Cleaora+Logo'">
+        <div class="tagline">✦ EFFORTLESS CLEANING , INSTANT SHINE ✦</div>
+    </header>
+
+    <div class="contact-bar">
+        📞 Order Now: <a href="tel:+917065381355">+91 7065381355</a> (Omveer)
+    </div>
+
+    <div class="container">
+        <div class="grid">
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="floor.jpg" alt="Cleaora Floor Cleaner" class="card-img" onerror="this.src='https://via.placeholder.com/300x320?text=Floor+Cleaner'">
+                </div>
+                <div class="card-body">
+                    <h3 class="product-title">Cleaora Floor Cleaner</h3>
+                    <span class="size-tag">500 ml - Powerful Cleaning Formula</span>
+                    <ul class="features">
+                        <li>Removes tough oil, grease & stains</li>
+                        <li>Gives ultimate diamond-like shine</li>
+                        <li>Neutralises bad odour completely</li>
+                        <li>100% Safe on hands</li>
+                        <li>Cleans Tiles, Marble, Wood & Granite</li>
+                    </ul>
+                    <a href="https://wa.me/917065381355?text=Hi%20Omveer,%20mujhe%20Cleaora%20Floor%20Cleaner%20order%20karna%20hai" class="order-btn" target="_blank">Order on WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="toilet.jpg" alt="Cleaora Toilet Cleaner" class="card-img" onerror="this.src='https://via.placeholder.com/300x320?text=Toilet+Cleaner'">
+                </div>
+                <div class="card-body">
+                    <h3 class="product-title">Cleaora Toilet Cleaner</h3>
+                    <span class="size-tag">500 ml - Thick Formula</span>
+                    <ul class="features">
+                        <li>Removes tough stains, limescale & rust</li>
+                        <li>Deep clean & complete hygiene</li>
+                        <li>Kills 99.9% germs and bacteria</li>
+                        <li>Leaves a long-lasting fresh fragrance</li>
+                        <li>Suitable for Indian & Western toilets</li>
+                    </ul>
+                    <a href="https://wa.me/917065381355?text=Hi%20Omveer,%20mujhe%20Cleaora%20Toilet%20Cleaner%20order%20karna%20hai" class="order-btn" target="_blank">Order on WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="bathroom.jpg" alt="Cleaora Bathroom Cleaner" class="card-img" onerror="this.src='https://via.placeholder.com/300x320?text=Bathroom+Cleaner'">
+                </div>
+                <div class="card-body">
+                    <h3 class="product-title">Cleaora Bathroom Cleaner</h3>
+                    <span class="size-tag">500 ml - Powerful Action</span>
+                    <ul class="features">
+                        <li>Deep cleaning for Sinks, Tubs, Tiles & Floors</li>
+                        <li>Removes tough oil, grease & water stains</li>
+                        <li>Fresh long-lasting fragrance</li>
+                        <li>Removes bad odour completely</li>
+                        <li>Safe on all bathroom surfaces</li>
+                    </ul>
+                    <a href="https://wa.me/917065381355?text=Hi%20Omveer,%20mujhe%20Cleaora%20Bathroom%20Cleaner%20order%20karna%20hai" class="order-btn" target="_blank">Order on WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="glass.jpg" alt="Cleaora Glass Cleaner" class="card-img" onerror="this.src='https://via.placeholder.com/300x320?text=Glass+Cleaner'">
+                </div>
+                <div class="card-body">
+                    <h3 class="product-title">Cleaora Glass Cleaner</h3>
+                    <span class="size-tag">500 ml - Spray Bottle</span>
+                    <ul class="features">
+                        <li>Streak-free mirror shine</li>
+                        <li>Sparkling clean action</li>
+                        <li>Safe for home use and glass tabletops</li>
+                        <li>Removes fingerprints & dust effortlessly</li>
+                    </ul>
+                    <a href="https://wa.me/917065381355?text=Hi%20Omveer,%20mujhe%20Cleaora%20Glass%20Cleaner%20order%20karna%20hai" class="order-btn" target="_blank">Order on WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="detergent.jpg" alt="Cleaora Detergent Liquid" class="card-img" onerror="this.src='https://via.placeholder.com/300x320?text=Detergent+Liquid'">
+                </div>
+                <div class="card-body">
+                    <h3 class="product-title">Cleaora Detergent Liquid</h3>
+                    <span class="size-tag">500 ml - Fabrics Care</span>
+                    <ul class="features">
+                        <li>Tough on stains, gentle on fabrics</li>
+                        <li>Best for both Machine wash & Bucket wash</li>
+                        <li>Clean & ultra-fresh fragrance</li>
+                        <li>Safe on colors, brightens clothes</li>
+                    </ul>
+                    <a href="https://wa.me/917065381355?text=Hi%20Omveer,%20mujhe%20Cleaora%20Detergent%20Liquid%20order%20karna%20hai" class="order-btn" target="_blank">Order on WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="dishwash.jpg" alt="Cleaora Dishwash Liquid" class="card-img" onerror="this.src='https://via.placeholder.com/300x320?text=Dishwash+Liquid'">
+                </div>
+                <div class="card-body">
+                    <h3 class="product-title">Cleaora Dishwash Liquid</h3>
+                    <span class="size-tag">500 ml - Clean & Shine</span>
+                    <ul class="features">
+                        <li>Tough on grease & food stains effortlessly</li>
+                        <li>Sparkling clean utensils</li>
+                        <li>Fresh Lemon fragrance removes bad odour</li>
+                        <li>Gentle on hands with mild formula</li>
+                    </ul>
+                    <a href="https://wa.me/917065381355?text=Hi%20Omveer,%20mujhe%20Cleaora%20Dishwash%20Liquid%20order%20karna%20hai" class="order-btn" target="_blank">Order on WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="car.jpg" alt="Cleaora Car Shampoo" class="card-img" onerror="this.src='https://via.placeholder.com/300x320?text=Car+Shampoo'">
+                </div>
+                <div class="card-body">
+                    <h3 class="product-title">Cleaora Car Shampoo</h3>
+                    <span class="size-tag">500 ml - Complete Car Care</span>
+                    <ul class="features">
+                        <li>Rich foam for deep body cleaning</li>
+                        <li>Removes tough road dirt & grime</li>
+                        <li>Brightens paint shine & protects layers</li>
+                        <li>Gentle on paint, safe & effective</li>
+                    </ul>
+                    <a href="https://wa.me/917065381355?text=Hi%20Omveer,%20mujhe%20Cleaora%20Car%20Shampoo%20order%20karna%20hai" class="order-btn" target="_blank">Order on WhatsApp</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Cleaora Cleaning Products. All Rights Reserved.</p>
+        <p>Designed for Boss Omveer | Powerful Cleaning Formula</p>
+    </footer>
+
+</body>
+</html>
